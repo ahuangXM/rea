@@ -66,6 +66,7 @@ export default defineConfig({
           { text: "Tool design", link: "/tool-design" },
           { text: "Testing", link: "/testing" },
           { text: "Releasing", link: "/releasing" },
+          { text: "项目结构/功能/用法分析", link: "/project-analysis" },
         ],
       },
     ],
